@@ -1,0 +1,98 @@
+Web Application Fundamentals 
+Q1. Role of Frontend (FE)
+
+The Frontend is the part of a web application that users directly see and interact with. It runs in the user’s browser and focuses on presentation, usability, and user experience.
+
+Key Responsibilities
+
+User Interface (UI):
+Responsible for designing and displaying the layout of the application, including buttons, forms, text, images, and navigation menus using HTML, CSS, and JavaScript.
+
+User Interaction:
+Handles user actions such as clicks, typing, scrolling, and form submissions to provide a smooth and interactive experience.
+
+Communication with Backend:
+Sends requests to the backend through APIs and displays the data received from the server dynamically without reloading the page.
+
+Q2. Role of Backend (BE)
+
+The Backend is the server-side part of a web application that manages data, logic, and security.
+
+Key Responsibilities
+
+Server-Side Processing:
+Processes requests received from the frontend and applies business logic to generate appropriate responses.
+
+Database Handling:
+Manages data storage, retrieval, updates, and deletion using databases such as MySQL, MongoDB, or PostgreSQL.
+
+Security and Authentication:
+Ensures secure access to the application by handling user authentication, authorization, and data protection.
+
+Q3. Business Logic
+
+Business Logic refers to the core rules and decision-making processes that define how a web application behaves and processes data. It ensures that the system follows real-world rules and requirements.
+
+Real-World Examples
+
+E-commerce Application:
+Calculating product prices, applying discounts, checking stock availability, and processing payments.
+
+Online Banking System:
+Verifying account balance before fund transfers and enforcing daily transaction limits.
+
+Food Delivery Application:
+Calculating delivery charges based on distance and estimating delivery time.
+
+Q4. Client–Server Model
+
+The Client–Server Model is an architectural model where tasks are divided between service providers (servers) and service requesters (clients).
+
+Explanation
+
+Client:
+The client is the user’s device or application (web browser or mobile app) that sends requests to the server.
+
+Server:
+The server processes client requests, applies logic, accesses databases, and sends responses back to the client.
+
+Communication:
+Communication happens through HTTP/HTTPS requests, where the client requests data and the server responds with data or status information.
+
+Q5. Three-Tier Architecture
+
+Three-Tier Architecture is a web application architecture that separates the application into three distinct layers.
+
+Layers
+
+Presentation Layer:
+Handles the user interface and user interactions (Frontend).
+
+Application (Business) Layer:
+Contains business logic and processes requests between the presentation and data layers.
+
+Data Layer:
+Manages the database and handles data storage and retrieval.
+
+Why Three-Tier Architecture Is Used
+
+Improves scalability and maintainability
+
+Ensures better separation of concerns
+
+Makes the application easier to debug and enhance
+
+Q6. JavaScript as a Backend Language
+
+JavaScript is widely used as a backend language due to its performance and strong ecosystem.
+
+Reasons
+
+Performance:
+JavaScript uses asynchronous and non-blocking operations, making it efficient for handling multiple requests.
+
+Ecosystem:
+A large ecosystem of npm packages simplifies backend development.
+
+Popular Backend Frameworks:
+Node.js, Express.js, and NestJS are commonly used to build scalable backend applications.
